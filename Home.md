@@ -1,0 +1,1 @@
+See the resource page at https://www.spigotmc.org/resources/chatprefixer.56778/ for the configuration tutorial.
